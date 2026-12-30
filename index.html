@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>last chapter</title>
+<meta name="claude:search" content="An interactive sealed letter. Break the wax seal, answer two playful questions, then read the letter. Cream, dusty pink and deep red paper style.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,600&family=Playfair+Display:wght@500&family=Homemade+Apple&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{height:100vh;height:100dvh;overflow:hidden;display:grid;place-items:center;padding:20px 18px calc(84px + env(safe-area-inset-bottom,0px));text-align:center;color:#5b2a2c;font:500 21px/1.55 'Cormorant Garamond',serif;background:radial-gradient(ellipse at 50% 35%,#f9e4df,#e3b6b3 70%,#c48f91)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+main{position:relative;width:min(100%,390px);max-height:100%;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:20px;padding:10px}
+h1{font:italic 600 34px/1.25 'Cormorant Garamond',serif}
+.in{animation:in .6s both}@keyframes in{from{opacity:0;translate:0 16px}}
+#env{position:relative;flex-shrink:0;width:min(100%,320px);aspect-ratio:8/5;border:0;cursor:pointer;background:#f3e2c7;border-radius:6px;box-shadow:0 18px 30px #6b2a2a55;rotate:-2deg}
+#env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,#e8d0ad 49.6%,#0000 50%) left bottom/50% 70% no-repeat,linear-gradient(to top left,#e8d0ad 49.6%,#0000 50%) right bottom/50% 70% no-repeat}
+#flap{position:absolute;left:0;right:0;top:0;height:62%;background:#ecd7b6;clip-path:polygon(0 0,100% 0,50% 100%);filter:brightness(.97);transform-origin:top;transition:transform .7s}
+#seal{position:absolute;left:calc(50% - 36px);top:calc(62% - 40px);width:72px;height:72px;transition:.5s}
+#seal i{position:absolute;inset:0;border-radius:48% 52% 46% 54%;background:radial-gradient(circle at 35% 30%,#b8434b,#6d1620 75%);box-shadow:0 4px 7px #0006,inset 0 0 0 9px #00000022;color:#f6d3c4;font:italic 30px/72px 'Cormorant Garamond',serif;font-style:italic;transition:.6s}
+#seal i:first-child{clip-path:polygon(0 0,55% 0,42% 35%,58% 55%,45% 100%,0 100%)}
+#seal i:last-child{clip-path:polygon(55% 0,100% 0,100% 100%,45% 100%,58% 55%,42% 35%)}
+.open #seal i:first-child{translate:-40px 50px;rotate:-40deg;opacity:0}
+.open #seal i:last-child{translate:40px 60px;rotate:45deg;opacity:0}
+.open #flap{transform:rotateX(180deg)}
+.choices{display:flex;flex-direction:column;gap:14px;width:100%;align-items:center}
+.choices button,.again{font:italic 600 21px 'Cormorant Garamond',serif;color:#6d1620;background:#fbf0de;border:1.5px solid #8d3540;border-radius:40px;padding:11px 30px;min-width:220px;box-shadow:0 4px 0 #8d354055;cursor:pointer;transition:translate .25s}
+.paper{width:100%;flex-shrink:0;padding:34px 26px;text-align:left;white-space:pre-line;background:#fbf2e0 repeating-linear-gradient(#0000 0 32px,#c48f9144 32px 33px);box-shadow:inset 0 0 40px #b9854a44,0 16px 34px #5b2a2c55;rotate:-.8deg;animation:unfold 1s both;transform-origin:top;line-height:33px}
+@keyframes unfold{from{opacity:0;transform:scaleY(.15) translateY(120px)}}
+.sign{font:22px 'Homemade Apple',cursive;text-align:right;margin-top:14px}
+.petal{position:fixed;top:-20px;width:13px;height:17px;border-radius:80% 0 70% 30%;background:#b8434b;opacity:.7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{translate:40px 105vh;rotate:420deg}}
+/* merah gelap */
+body{background:radial-gradient(ellipse at 50% 38%,#6e0f18,#3f070d 60%,#1c0205);color:#f3ddc4}
+#env{background:#8a1a24;box-shadow:0 20px 34px #000a}
+#env::before{background:linear-gradient(to top right,#74131c 49.6%,#0000 50%) left bottom/50% 70% no-repeat,linear-gradient(to top left,#74131c 49.6%,#0000 50%) right bottom/50% 70% no-repeat}
+#flap{background:#981f2a;filter:drop-shadow(0 2px 0 #0004)}
+#seal i{background:radial-gradient(circle at 35% 30%,#e6c27a,#8f6427 75%);color:#3f070d}
+.choices button,.again{color:#f3ddc4;background:#7c141e;border-color:#d8b277;box-shadow:0 4px 0 #0007}
+.paper{color:#4a1217;background-color:#f1e3c8;box-shadow:inset 0 0 50px #7a2a1a55,0 18px 36px #000a;background-image:repeating-linear-gradient(#0000 0 32px,#8a1a2433 32px 33px)}
+.petal{background:#9e1b27}
+/* hitam kemerahan + crimson + emas */
+body{background:radial-gradient(ellipse at 50% 35%,#2a0d0e,#160809 45%,#0c0606);color:#f7efe8}
+body::after{content:"";position:fixed;inset:14px;pointer-events:none;border:1px solid #d9b08a1f;box-shadow:inset 0 0 0 9px #0000,inset 0 0 0 10px #d9b08a14}
+h1{font-family:'Playfair Display',serif;font-weight:500;font-style:normal;color:#fbf6f1}
+#main>p{font-style:italic;background:linear-gradient(90deg,#d8a97c,#f6e0bd,#c9946b);-webkit-background-clip:text;background-clip:text;color:transparent}
+#env{background:#1d0c0d;box-shadow:0 0 0 1px #d9b08a40,0 0 50px #8b000055,0 22px 34px #000c}
+#env::before{background:linear-gradient(to top right,#241011 49.6%,#0000 50%) left bottom/50% 70% no-repeat,linear-gradient(to top left,#241011 49.6%,#0000 50%) right bottom/50% 70% no-repeat}
+#flap{background:#2c1314;filter:none}
+#seal{filter:drop-shadow(0 0 16px #c4102acc)}
+#seal i{background:radial-gradient(circle at 35% 28%,#c8203a,#8e0008 55%,#5a0004);color:#eeb08a;box-shadow:0 4px 7px #0008,inset 0 0 0 7px #00000022,inset 0 0 0 8px #e8a08055}
+.choices button,.again{color:#f3e2d3;background:linear-gradient(#8a1c20,#6c1418);border:1px solid #b8545099;border-radius:3px;box-shadow:0 6px 18px #0009}
+.paper{color:#2b1112}
+.petal{background:#8e0a14}
+main{max-height:calc(100vh - 104px);max-height:calc(100dvh - 104px - env(safe-area-inset-bottom,0px));overscroll-behavior:contain}
+.paper{font-size:20px}
+/* surat lurus, scrollbar disembunyikan, tekstur tetap */
+main{scrollbar-width:none;padding:10px 14px 22px}
+main::-webkit-scrollbar{display:none}
+.paper{rotate:none;border-radius:4px;overflow-wrap:break-word;box-shadow:inset 0 0 50px #7a2a1a55,0 6px 14px #0009;background-image:repeating-linear-gradient(#0000 0 32px,#8a1a2433 32px 33px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+.hold{flex-shrink:0;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;background:linear-gradient(#d8b27788,#d8b27788) left/0% 100% no-repeat,linear-gradient(#8a1c20,#6c1418)}
+.hold.on{background-size:100% 100%,auto;transition:background-size 1.4s linear}
+.judul{font:400 54px/1.2 'Pinyon Script',cursive;color:#f6e0bd;text-shadow:0 0 18px #c4102a99}
+</style>
+</head>
+<body>
+<main id="main"></main>
+<script>
+/* ===== EDIT DI SINI =====
+   enter di dalam kalimat ditulis \n
+   "kabur": true membuat pilihan itu lari saat mau dipencet */
+const DATA = {
+  "penerima": "Mario",
+  "pengirim": "- milik kamu, selamanya.",
+  "pembuka": "for my dearest",
+  "petunjuk": "tap the seal",
+  "pertanyaan": [
+    {
+      "tanya": "kamu bakal selalu sayang aku?",
+      "pilihan": [
+        {
+          "teks": "iya"
+        },
+        {
+          "teks": "ngga",
+          "kabur": true
+        }
+      ],
+      "balasan": "🤍"
+    },
+    {
+      "tanya": "kamu bakal lupain aku?",
+      "pilihan": [
+        {
+          "teks": "iya",
+          "kabur": true
+        },
+        {
+          "teks": "ngga"
+        }
+      ],
+      "balasan": "🤍"
+    }
+  ],
+  "surat": "hai kak, kalo aku udah kirim ini berarti waktu aku sama kamu udah mau habis ya.. jujur aja masih banyak pertanyaan di kepala aku, tapi aku gamau nanya lebih jauh, dengan kamu udah mau cerita ke aku aja itu udah lebih dari cukup ^^\n\nkak, sebenernya.. kita ini beneran gabisa atau emang belum waktunya? kadang aku suka berdoa gapapa kalo emang kita harus pisah dulu tapi tolong kalo dipertemuin lagi aku mau buat selamanya, sejujurnya aku gamau in another life, aku mau in this life tapi mau sampai kapanpun kayanya aku bakal terus pilih kamu,\n\njadi tolong ya kak hidup lebih baik kedepannya, selalu senyum juga, dijaga kesehatannya, jangan sampai masuk rs lagi.. dan terimakasih karena udah bertahan, 1 hal yang kamu perlu tau kamu gapernah gagal jadi pasangan aku dan aku gapernah nyesel ketemu sama kamu, kamu itu pasangan yang baik buat aku, kaka yang baik buat adik kamu dan anak yang baik buat orang tua kamu. kak tolong tetep bahagia ya? ada atau ngga adanya aku di hidup kamu, karena aku salah satu orang yang terus pengen kamu bahagia.\n\nada 1 hal yang keinget banget dari bouquet yang kamu isi, kamu ga jual kesedihan kak, kamu cerita bukan berarti kamu jual kesedihan aku gapernah ngerasa kaya gitu, aku berterimakasih karena kamu mau ceritain hal itu makasih karena udah percaya sama aku, kalo kamu lagi cape itu hal wajar, nangis juga gapapa karena aku tau kamu kadang juga suka nangis walaupun kamu maksain keliatan baik' aja di depan aku, aku tau kamu secape apa tiap harinya walaupun kamu gabilang, and i'm so proud of u kakk aku bakal selalu support kamu dan bakal terus ada buat kamu gimanapun keadannya.\n\nlalu, yang kaka bilang tentang fisik kaka yang berubah aku gapernah masalahin itu semua, mau gimanapun asal itu kakak aku gaakan pernah masalahin, aku sedih kalo kaka bilang ga pede gara' penampilan kaka yang sekarang, aku bukan orang yang bakal permasalahin atau bakal ilfeel karena hal itu.\n\njujur aja aku sedih banget, aku ngetik ini aja sambil nangis tapi aku juga gabisa apa', pisah karena keadaan kenapa sakit banget ya, aku sedih karena kehilangan kamu ga cuman sebagai pasangan aja, aku juga sedih karena kalo gaada kamu aku gabisa ceritain hal' yang buat aku seneng, gaada kamu selama 6 bulan kemarin aja hidup aku langsung berubah banyak kak :( tapi kemarin waktu kamu dateng lagi ternyata bahagianya aku juga cuman sementara, buat kali ini aku gamau bilang aku gapapa,\n\ndan makasih juga karena udah jadi bagian dari hidup aku? harusnya.. maret nanti aku udah 2 tahun sama kamu ^^ makasih udah bikin hidup aku berubah 190° waktu kamu ada di hidup aku, kedepannya aku gatau bakal gimana.. mungkin aku bakal terus ada ditempat yang sama dan yang paling penting aku gaakan pernah nutup akses buat kamu, mau kamu balik lagi ataupun ngga, aku aja gatau sampai kapan bakal tetep di halaman yang sama dan terus nunggu kamu.\n\njadi, tolong jangan pernah lupain aku ya kak? akuu sayang banget sama kamu tetep jadi mario yang aku kenal ya? i love u kak.. 🤍",
+  "ulang": "close the letter",
+  "jeda": ["eits, jangan dibuka dulu..", "cari tempat yang tenang ya", "tarik napas pelan-pelan", "ini bab terakhir, bacanya jangan buru-buru 🤍"],
+  "tahan": "tahan kalo udah siap"
+};
+/* ===== SELESAI EDIT ===== */
+
+const main = document.getElementById('main'), D = DATA;
+const el = (tag, cls, text) => { const e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; };
+const show = (...n) => { n.forEach((e,i) => { if(!e.classList.contains('paper')){ e.classList.add('in'); e.style.animationDelay = i*.15+'s'; } }); main.replaceChildren(...n); };
+let ac;
+function noise(len, freq, vol){
+  if(!ac) return; const b = ac.createBuffer(1, ac.sampleRate*len, ac.sampleRate), d = b.getChannelData(0);
+  for(let i=0;i<d.length;i++) d[i] = (Math.random()*2-1)*(1-i/d.length)**2;
+  const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain();
+  s.buffer = b; f.type = 'bandpass'; f.frequency.value = freq; g.gain.value = vol; s.connect(f).connect(g).connect(ac.destination); s.start();
+}
+function chime(){
+  if(!ac) return; [659,880,1109].forEach((hz,i) => { const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime+i*.14; o.frequency.value = hz; g.gain.setValueAtTime(.07,t); g.gain.exponentialRampToValueAtTime(.001,t+1); o.connect(g).connect(ac.destination); o.start(t); o.stop(t+1); });
+}
+function start(){
+  const env = el('button'); env.id = 'env'; env.setAttribute('aria-label', D.petunjuk);
+  const flap = el('span'); flap.id = 'flap'; const seal = el('span'); seal.id = 'seal'; seal.append(el('i','',D.penerima[0]), el('i','',D.penerima[0])); env.append(flap, seal);
+  env.onclick = () => {
+    env.onclick = null; ac = ac || new (window.AudioContext||window.webkitAudioContext)();
+    noise(.12, 2400, .9); navigator.vibrate?.([30,30,30]); env.classList.add('open'); setTimeout(() => noise(.5, 1500, .35), 350);
+    setTimeout(() => ask(0), 1300);
+  };
+  show(el('h1','judul',D.pembuka), env, el('p','',D.petunjuk));
+}
+function jeda(){
+  const lines = D.jeda.map(t => el('p','',t));
+  const b = el('button','again hold',D.tahan); let timer;
+  const go = () => { navigator.vibrate?.(60); letter(); };
+  const stop = () => { clearTimeout(timer); b.classList.remove('on'); };
+  b.onpointerdown = () => { b.classList.add('on'); noise(.1, 900, .3); timer = setTimeout(go, 1400); };
+  b.onpointerup = b.onpointerleave = b.onpointercancel = stop;
+  b.oncontextmenu = e => e.preventDefault();
+  b.onclick = e => { if(e.detail === 0) go(); };
+  show(...lines, b);
+  [...lines, b].forEach((n,i) => n.style.animationDelay = i*1.1+'s');
+}
+function ask(i){
+  if(i >= D.pertanyaan.length) return jeda();
+  const q = D.pertanyaan[i], box = el('div','choices'), title = el('h1','',q.tanya);
+  q.pilihan.forEach(p => {
+    const b = el('button','',p.teks); let runs = 0, flee = p.kabur;
+    const run = () => { runs++; noise(.15, 900, .3); b.style.translate = `${(runs%2 ? 1 : -1)*(40+Math.random()*40)}px ${Math.random()*30-15}px`; if(runs > 3){ b.textContent = q.pilihan.find(x => !x.kabur).teks; b.style.translate = ''; flee = false; } };
+    b.onpointerdown = e => { if(flee){ e.preventDefault(); run(); b.dataset.ran = 1; } };
+    b.onclick = () => {
+      if(b.dataset.ran){ delete b.dataset.ran; return; }
+      if(flee) return run();
+      noise(.08, 1800, .5); box.querySelectorAll('button').forEach(x => x.disabled = true); title.textContent = q.balasan; setTimeout(() => ask(i+1), 1100);
+    };
+    box.append(b);
+  });
+  show(title, box);
+}
+function letter(){
+  chime(); noise(.6, 1200, .4);
+  const paper = el('div','paper', D.surat); paper.append(el('p','sign',D.pengirim));
+  const again = el('button','again',D.ulang); again.style.flexShrink = 0; again.onclick = () => { main.scrollTop = 0; start(); };
+  show(paper, again); main.scrollTop = 0;
+  for(let i=0;i<8;i++){ const p = el('i','petal'); p.style.left = Math.random()*100+'vw'; p.style.animationDuration = 7+Math.random()*5+'s'; p.style.animationDelay = Math.random()*2+'s'; p.onanimationend = () => p.remove(); document.body.append(p); }
+}
+start();
+</script>
+</body>
+</html>
